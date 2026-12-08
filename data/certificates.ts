@@ -16,14 +16,25 @@ export type Certificate = {
 };
 
 export const certificates: Certificate[] = [
-   {
-    title: "XPro Travel",
-    subtitle: "Travel booking and tourism management website",
-    organization: "PT Kreasi Media",
-    date: "Des, 2024",
+  {
+    title: "Pengembang Web Pratama",
+    subtitle: "BNSP Competency Certification",
+    organization: "LSP Informatika",
+    date: "Nov, 2026",
     description:
-      "Developed a travel website focused on presenting travel destinations, tour information, and an accessible booking experience with a responsive web interface.",
-    images: ["/images/sertifikat/xprotravel.jpg", "/images/sertifikat/nilaixpro.jpg"],
+      "Declared competent in the Pengembang Web Pratama competency assessment (10 November 2026). Physical certificate will be issued at graduation.",
+    images: ["/images/sertifikat/bnsp-pengembang-web-pratama.jpg", "/images/sertifikat/bnsp-pengembang-web-pratama.jpg"],
+    placeholder: true,
+  },
+
+  {
+    title: "POS & Laundry Management",
+    subtitle: "Full-stack point of sales and laundry management application",
+    organization: "PT WAN Teknologi Internasional",
+    date: "June, 2026",
+    description:
+      "Completed a competency project by developing a full-stack POS and laundry management application covering database implementation, backend and RESTful API development, frontend web development, mobile application development, and system testing with UI/UX evaluation.",
+    images: ["/images/sertifikat/laundry.png", "/images/sertifikat/nilailaund.png"],
   },
 
   {
@@ -47,12 +58,12 @@ export const certificates: Certificate[] = [
   },
 
   {
-    title: "POS & Laundry Management",
-    subtitle: "Full-stack point of sales and laundry management application",
-    organization: "PT WAN Teknologi Internasional",
-    date: "June, 2026",
+    title: "XPro Travel",
+    subtitle: "Travel booking and tourism management website",
+    organization: "PT Kreasi Media",
+    date: "Des, 2024",
     description:
-      "Completed a competency project by developing a full-stack POS and laundry management application covering database implementation, backend and RESTful API development, frontend web development, mobile application development, and system testing with UI/UX evaluation.",
-    images: ["/images/sertifikat/laundry.png", "/images/sertifikat/nilailaund.png"],
+      "Developed a travel website focused on presenting travel destinations, tour information, and an accessible booking experience with a responsive web interface.",
+    images: ["/images/sertifikat/xprotravel.jpg", "/images/sertifikat/nilaixpro.jpg"],
   },
 ];

@@ -139,16 +139,19 @@ export function About() {
             </div>
 
             <div
-              className="grid grid-cols-3 gap-3 border-y py-6 sm:gap-4"
+              className="grid grid-cols-3 gap-4 border-y py-5 sm:gap-6"
               style={{ borderColor: "var(--border)" }}
             >
               {stats.map((s) => (
-                <div key={s.label}>
-                  <p className="mb-2 text-[10px] font-semibold uppercase tracking-wider sm:text-[11px]">
-                    {s.label}
-                  </p>
-                  <p className="font-feature-tabular text-2xl font-extrabold sm:text-3xl">
+                <div key={s.label} className="min-w-0 text-center sm:text-left">
+                  <p className="font-feature-tabular text-2xl font-extrabold leading-none sm:text-3xl">
                     {s.value}
+                  </p>
+                  <p
+                    className="mt-2 text-[10px] font-semibold uppercase tracking-[0.12em] sm:text-[11px]"
+                    style={{ color: "var(--muted)" }}
+                  >
+                    {s.label}
                   </p>
                 </div>
               ))}

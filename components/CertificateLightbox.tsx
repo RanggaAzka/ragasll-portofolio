@@ -1,9 +1,9 @@
 "use client";
 
 import { useEffect, useRef, useCallback, useState } from "react";
-import Image from "next/image";
 import { X, ChevronLeft, ChevronRight } from "lucide-react";
 import { gsap } from "@/lib/gsap";
+import { SmartImage } from "@/components/SmartImage";
 import type { Certificate } from "@/data/certificates";
 
 type Props = {
@@ -108,26 +108,24 @@ export function CertificateLightbox({ selectedIndex, certificates, onClose }: Pr
         ref={contentRef}
         className="flex max-h-[90vh] w-full max-w-4xl flex-col items-center gap-4 px-14 py-16 sm:px-20"
       >
-        {/* Image area */}
         <div
           ref={imageWrapRef}
           className="relative aspect-[4/3] w-full overflow-hidden rounded-2xl select-none"
           style={{ cursor: "default" }}
         >
-          <Image
+          <SmartImage
             src={cert.images[0]}
             alt={cert.title}
             fill
             sizes="(min-width: 1024px) 800px, 90vw"
-            className="object-contain pointer-events-none"
+            className="pointer-events-none object-contain"
             draggable={false}
             priority
+            fallbackLabel={cert.placeholder ? "Certificate pending" : cert.title}
+            containerClassName="rounded-2xl"
           />
-
-
         </div>
 
-        {/* Info */}
         <div className="text-center">
           <h3 className="text-lg font-bold text-white sm:text-xl">
             {cert.title}
@@ -138,6 +136,14 @@ export function CertificateLightbox({ selectedIndex, certificates, onClose }: Pr
           >
             {cert.organization} &middot; {cert.date}
           </p>
+          {cert.placeholder && (
+            <p
+              className="mt-3 text-xs font-medium"
+              style={{ color: "rgba(255,255,255,0.72)" }}
+            >
+              Declared competent. Physical certificate will be issued at graduation.
+            </p>
+          )}
           <p
             className="mt-3 text-xs font-medium"
             style={{ color: "rgba(255,255,255,0.4)" }}

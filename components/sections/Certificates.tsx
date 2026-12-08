@@ -109,30 +109,35 @@ export function Certificates() {
                     fallbackLabel={certificate.title}
                   />
 
-                  {/* Clickable overlay */}
                   <button
                     type="button"
                     onClick={() => setLightboxIndex(i)}
                     data-cursor-hover
                     className="absolute inset-0 z-10 grid place-items-center bg-black/0 transition-colors hover:bg-black/30"
-                    aria-label={`View ${certificate.title} certificate`}
+                    aria-label={
+                      certificate.placeholder
+                        ? `View ${certificate.title} status`
+                        : `View ${certificate.title} certificate`
+                    }
                   >
-                    <span className="flex items-center gap-1.5 rounded-full border px-3 py-1.5 text-[10px] font-semibold uppercase tracking-wider text-white opacity-0 backdrop-blur-sm transition-opacity group-hover:opacity-100 hover:opacity-100"
+                    <span
+                      className="flex items-center gap-1.5 rounded-full border px-3 py-1.5 text-[10px] font-semibold uppercase tracking-wider text-white opacity-0 backdrop-blur-sm transition-opacity group-hover:opacity-100 hover:opacity-100"
                       style={{ borderColor: "rgba(255,255,255,0.25)", background: "rgba(0,0,0,0.4)" }}
                     >
                       <ImageIcon size={12} />
-                      View Certificate
+                      {certificate.placeholder ? "View Status" : "View Certificate"}
                     </span>
                   </button>
 
-                  {/* Image count badge */}
-                  <div
-                    className="absolute bottom-3 right-3 z-10 flex items-center gap-1 rounded-full border px-2 py-1 text-[10px] font-medium text-white"
-                    style={{ borderColor: "rgba(255,255,255,0.2)", background: "rgba(0,0,0,0.5)" }}
-                  >
-                    <ImageIcon size={10} />
-                    1
-                  </div>
+                  {!certificate.placeholder && (
+                    <div
+                      className="absolute bottom-3 right-3 z-10 flex items-center gap-1 rounded-full border px-2 py-1 text-[10px] font-medium text-white"
+                      style={{ borderColor: "rgba(255,255,255,0.2)", background: "rgba(0,0,0,0.5)" }}
+                    >
+                      <ImageIcon size={10} />
+                      1
+                    </div>
+                  )}
                 </div>
 
                 <div
@@ -159,6 +164,14 @@ export function Certificates() {
                   >
                     {certificate.organization}
                   </p>
+                  {certificate.placeholder && (
+                    <span
+                      className="mt-3 inline-flex rounded-full border px-2 py-0.5 text-[9px] font-semibold uppercase tracking-wider"
+                      style={{ borderColor: "var(--border-strong)", color: "var(--muted)" }}
+                    >
+                      Certificate pending
+                    </span>
+                  )}
                   <p
                     className="mt-5 text-sm leading-relaxed sm:text-base"
                     style={{ color: "var(--muted)" }}

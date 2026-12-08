@@ -4,7 +4,9 @@
 // ─────────────────────────────────────────────────────────────
 
 export const site = {
+  url: "https://ragasll.me",
   name: "Ragasll",
+  fullName: "Rangga Azka",
   firstName: "Ragasll",
   lastName: "Azka",
   initials: "RA",
@@ -25,7 +27,7 @@ export const site = {
 
 export const stats = [
   { label: "Projects", value: "20+" },
-  { label: "Certificates", value: "4+" },
+  { label: "Certificates", value: "4" },
   { label: "Years Learning", value: "3+" },
 ] as const;
 

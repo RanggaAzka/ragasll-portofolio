@@ -21,7 +21,6 @@ export const projects: Project[] = [
     description: "Modern perfume website built with Laravel.",
     technology: ["Laravel", "MySQL", "Tailwind CSS"],
     image: "/images/projects/perfume.png",
-    liveUrl: "#",
     githubUrl: "https://github.com/RanggaAzka/Perfume",
   },
   {
@@ -30,8 +29,6 @@ export const projects: Project[] = [
     description: "Modern hotel management and booking website.",
     technology: ["PHP", "MySQL", "JavaScript"],
     image: "/images/projects/hotel.png",
-    liveUrl: "#",
-    githubUrl: "#",
   },
   {
     number: "03",
@@ -39,7 +36,6 @@ export const projects: Project[] = [
     description: "Modern car showroom website.",
     technology: ["React", "Next.js", "Tailwind CSS"],
     image: "/images/projects/only-cars.png",
-    liveUrl: "#",
     githubUrl: "https://github.com/RanggaAzka/Only-Cars",
   },
   {
@@ -48,7 +44,6 @@ export const projects: Project[] = [
     description: "Modern travel website for showcasing destinations and travel packages.",
     technology: ["Laravel", "MySQL"],
     image: "/images/projects/xpro-travel.png",
-    liveUrl: "#",
     githubUrl: "https://github.com/RanggaAzka/Xpro-Travel-Page",
   },
 ];

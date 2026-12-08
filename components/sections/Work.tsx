@@ -10,6 +10,7 @@ import { SmartImage } from "@/components/SmartImage";
 import { BackgroundLines } from "@/components/BackgroundLines";
 import { Lightbox } from "@/components/Lightbox";
 import { projects } from "@/data/projects";
+import { isRealHref } from "@/lib/utils";
 
 
 /** Target visual state for a gallery item at a given distance from active. */
@@ -214,7 +215,7 @@ export function Work() {
             {activeProject.description}
           </p>
           <div className="mt-5 flex items-center justify-center gap-6">
-            {activeProject.liveUrl && (
+            {isRealHref(activeProject.liveUrl) && (
               <a
                 href={activeProject.liveUrl}
                 target="_blank"
@@ -225,7 +226,7 @@ export function Work() {
                 View Project →
               </a>
             )}
-            {activeProject.githubUrl && (
+            {isRealHref(activeProject.githubUrl) && (
               <a
                 href={activeProject.githubUrl}
                 target="_blank"

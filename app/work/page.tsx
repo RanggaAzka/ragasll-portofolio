@@ -6,10 +6,22 @@ import { Footer } from "@/components/Footer";
 import { BackgroundLines } from "@/components/BackgroundLines";
 import { projects } from "@/data/projects";
 import { site } from "@/data/site";
+import { isRealHref } from "@/lib/utils";
+
+const title = `Work Archive — ${site.fullName}`;
 
 export const metadata: Metadata = {
-  title: `Work Archive — ${site.name}`,
-  description: `A complete collection of projects and technical work by ${site.name}.`,
+  title,
+  description: `A complete collection of projects and technical work by ${site.fullName}.`,
+  alternates: {
+    canonical: "/work",
+  },
+  openGraph: {
+    title,
+    description: `A complete collection of projects and technical work by ${site.fullName}.`,
+    url: "/work",
+    type: "website",
+  },
 };
 
 export default function WorkArchivePage() {
@@ -79,7 +91,7 @@ export default function WorkArchivePage() {
                 </div>
 
                 <div className="flex shrink-0 items-center gap-4 pl-9 sm:pl-0">
-                  {project.githubUrl && (
+                  {isRealHref(project.githubUrl) && (
                     <a
                       href={project.githubUrl}
                       target="_blank"
@@ -90,7 +102,7 @@ export default function WorkArchivePage() {
                       <FolderGit2 size={18} strokeWidth={1.75} />
                     </a>
                   )}
-                  {project.liveUrl && (
+                  {isRealHref(project.liveUrl) && (
                     <a
                       href={project.liveUrl}
                       target="_blank"

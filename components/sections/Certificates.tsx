@@ -9,7 +9,7 @@ import { SmartImage } from "@/components/SmartImage";
 import { BackgroundLines } from "@/components/BackgroundLines";
 import { CertificateLightbox } from "@/components/CertificateLightbox";
 import { certificates } from "@/data/certificates";
-import { cn } from "@/lib/utils";
+import { cn, isRealHref } from "@/lib/utils";
 
 export function Certificates() {
   const sectionRef = useRef<HTMLElement>(null);
@@ -165,7 +165,7 @@ export function Certificates() {
                   >
                     {certificate.description}
                   </p>
-                  {certificate.certificateHref && (
+                  {isRealHref(certificate.certificateHref) && (
                     <a
                       href={certificate.certificateHref}
                       target="_blank"

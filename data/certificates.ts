@@ -24,8 +24,6 @@ export const certificates: Certificate[] = [
     description:
       "Developed a travel website focused on presenting travel destinations, tour information, and an accessible booking experience with a responsive web interface.",
     images: ["/images/sertifikat/xprotravel.jpg", "/images/sertifikat/nilaixpro.jpg"],
-    certificateHref: "#",
-    placeholder: true,
   },
 
   {
@@ -36,8 +34,6 @@ export const certificates: Certificate[] = [
     description:
       "Built a web-based data management system with structured data processing, CRUD functionality, database integration, and a responsive interface for efficient information management.",
     images: ["/images/sertifikat/sistempendataan.jpg", "/images/sertifikat/nilaipendataan.jpg"],
-    certificateHref: "#",
-    placeholder: true,
   },
 
   {
@@ -48,8 +44,6 @@ export const certificates: Certificate[] = [
     description:
       "Developed a digital voting system that manages voting data and user interactions while providing a simple, structured, and responsive interface.",
     images: ["/images/sertifikat/Votingsistem.jpg", "/images/sertifikat/nilaivoting.jpg"],
-    certificateHref: "#",
-    placeholder: true,
   },
 
   {
@@ -60,7 +54,5 @@ export const certificates: Certificate[] = [
     description:
       "Completed a competency project by developing a full-stack POS and laundry management application covering database implementation, backend and RESTful API development, frontend web development, mobile application development, and system testing with UI/UX evaluation.",
     images: ["/images/sertifikat/laundry.png", "/images/sertifikat/nilailaund.png"],
-    certificateHref: "#",
-    placeholder: true,
   },
 ];

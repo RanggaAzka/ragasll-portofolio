@@ -42,7 +42,7 @@ export const milestones: Milestone[] = [
     icon: "users",
   },
   {
-    title: "Praktik Kerja Lapangan",
+    title: "Field Work Practice",
     description:
       "Joined PT Fourbest Synergy as a development intern, contributing to the development of GSK CMS (Master Data), including database management, backend API development, frontend implementation, and organizational data management. Gained practical experience in collaborative software development, system architecture, and professional development workflows.",
     date: "2026 - 2027",

@@ -7,7 +7,7 @@ export type Milestone = {
   title: string;
   description: string;
   date: string;
-  icon: "rocket" | "folder" | "layers" | "users";
+  icon: "rocket" | "folder" | "layers" | "users" | "briefcase";
   href?: string;
   placeholder?: boolean;
 };
@@ -40,5 +40,12 @@ export const milestones: Milestone[] = [
       "Collaborated with a team to design, develop, and improve web applications through real project experience.",
     date: "2025",
     icon: "users",
+  },
+  {
+    title: "Praktik Kerja Lapangan",
+    description:
+      "Joined PT Fourbest Synergy as a development intern, contributing to the development of GSK CMS (Master Data), including database management, backend API development, frontend implementation, and organizational data management. Gained practical experience in collaborative software development, system architecture, and professional development workflows.",
+    date: "2026 - 2027",
+    icon: "briefcase",
   },
 ];

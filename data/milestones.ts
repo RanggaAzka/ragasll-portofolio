@@ -35,9 +35,9 @@ export const milestones: Milestone[] = [
     icon: "layers",
   },
   {
-    title: "Team Project Experience",
+    title: "App Mobile & Full-Stack Development",
     description:
-      "Collaborated with a team to design, develop, and improve web applications through real project experience.",
+      "Building an integrated application system with a Laravel backend, connected to React Native via a REST API.",
     date: "2025",
     icon: "users",
   },

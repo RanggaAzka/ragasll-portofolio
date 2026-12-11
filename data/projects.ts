@@ -29,6 +29,7 @@ export const projects: Project[] = [
     description: "Modern hotel management and booking website.",
     technology: ["Laravel", "MySQL", "JavaScript"],
     image: "/images/projects/hotel.png",
+    githubUrl: "https://github.com/RanggaAzka/Hotel-BNSP",
   },
   {
     number: "03",

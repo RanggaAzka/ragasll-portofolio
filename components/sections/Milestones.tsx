@@ -1,7 +1,7 @@
 "use client";
 
 import { useRef, type ElementType } from "react";
-import { Briefcase, Code, ExternalLink, FolderGit2, Layers, Users, type LucideIcon } from "lucide-react";
+import { Briefcase, ExternalLink, FolderGit2, Layers, MonitorSmartphone, Rocket, type LucideIcon } from "lucide-react";
 import { useGSAP } from "@gsap/react";
 import { gsap } from "@/lib/gsap";
 import { useReducedMotion } from "@/lib/useReducedMotion";
@@ -9,10 +9,10 @@ import { BackgroundLines } from "@/components/BackgroundLines";
 import { milestones, type Milestone } from "@/data/milestones";
 
 const ICONS: Record<Milestone["icon"], LucideIcon> = {
-  rocket: Code,
+  rocket: Rocket,
   folder: FolderGit2,
   layers: Layers,
-  users: Users,
+  smartphone: MonitorSmartphone,
   briefcase: Briefcase,
 };
 

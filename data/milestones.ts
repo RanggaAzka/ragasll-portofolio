@@ -7,7 +7,7 @@ export type Milestone = {
   title: string;
   description: string;
   date: string;
-  icon: "rocket" | "folder" | "layers" | "users" | "briefcase";
+  icon: "rocket" | "folder" | "layers" | "smartphone" | "briefcase";
   href?: string;
   placeholder?: boolean;
 };
@@ -39,7 +39,7 @@ export const milestones: Milestone[] = [
     description:
       "Developing an integrated application by building a Laravel backend and connecting it to a React Native mobile application through REST API, enabling seamless data communication between platforms.",
     date: "2025",
-    icon: "users",
+    icon: "smartphone",
   },
   {
     title: "Field Work Practice",

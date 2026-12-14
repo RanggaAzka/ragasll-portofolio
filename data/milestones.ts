@@ -35,9 +35,9 @@ export const milestones: Milestone[] = [
     icon: "layers",
   },
   {
-    title: "App Mobile & Full-Stack Development",
+    title: "Full-Stack & Mobile App Development",
     description:
-      "Building an integrated application system with a Laravel backend, connected to React Native via a REST API.",
+      "Developing an integrated application by building a Laravel backend and connecting it to a React Native mobile application through REST API, enabling seamless data communication between platforms.",
     date: "2025",
     icon: "users",
   },
